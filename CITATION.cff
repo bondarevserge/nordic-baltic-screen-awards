@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "nordic-baltic-screen-awards"
+version: "0.1.0"
+date-released: "2026-12-18"
+license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/bondarevserge/nordic-baltic-screen-awards"
+abstract: "Cross-registry dataset, validator, and exact-title project joiner for official Nordic, Baltic, and Eurimages public screen production awards and tax-incentive decisions (2020-2026)."
+authors:
+  - family-names: "Bondarev"
+    given-names: "Sergei"
+    affiliation: "Kulturell Fredsstrategi Bondarev Nordic Lab (Helsinki, Finland · Business ID 3560780-6)"
+    orcid: "https://orcid.org/0009-0001-6912-7216"
+keywords:
+  - film-funding
+  - audiovisual
+  - production-incentives
+  - nordic
+  - baltic
+  - eurimages
+  - open-data

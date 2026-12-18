@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0) — Data & Documentation Notice
+
+Copyright (c) 2026 Sergei Bondarev · Kulturell Fredsstrategi Bondarev Nordic Lab
+(Helsinki, Finland · Business ID 3560780-6 · ORCID https://orcid.org/0009-0001-6912-7216)
+
+1. Software / Code (`*.py`):
+   Licensed under the MIT License (see `LICENSE`).
+
+2. Compiled Data Tables, Annotations, Cross-Registry Joins, and Documentation (`*.csv`, `*.md`):
+   The author's selection, arrangement, verification metadata, stage typing, trap taxonomy,
+   and documentation are licensed under the Creative Commons Attribution 4.0 International
+   License (CC-BY-4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+   You are free to share and adapt this material for any purpose, even commercially,
+   provided that you give appropriate credit to:
+   Sergei Bondarev · Kulturell Fredsstrategi Bondarev Nordic Lab (ORCID 0009-0001-6912-7216),
+   provide a link to the license, and indicate if changes were made.
+
+3. Upstream Official Public Records:
+   Underlying statutes, parliamentary records, official gazettes, public funding decisions,
+   and company-register facts remain subject to their respective national and European Union
+   public-sector open-data or statutory-reproduction rules. No rights are claimed over
+   official public-domain legislative texts.
